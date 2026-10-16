@@ -39,9 +39,10 @@ long-context foundation models across various AI disciplines, including but not 
 ### Guidelines
 
 * Paper submission is hosted on [OpenReview](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/LCFM).
-* We welcome short papers __up to 4 pages__ or long papers __up to 8 pages__, not including references or appendix.
-  * Please use the provided LaTex template ([Overleaf](https://www.overleaf.com/read/bpbmtzvcjnyh#b842b3)) for your submission.
-  * The paper should be anonymized and uploaded to OpenReview as a single PDF. 
+* ~~We welcome short papers **up to 4 pages** or long papers **up to 8 pages**.~~
+**Camera-Ready Update:** One additional page is allowed for camera-ready submissions, with a maximum of **9 pages** (excluding references and appendix).
+  * Please use the NeurIPS LaTex template ([Overleaf](https://www.overleaf.com/read/bpbmtzvcjnyh#b842b3)) for your submission.
+  * The paper should be ~~anonymized~~ **de-anonymized for camera-ready submission (with author names and affiliations visible)** and uploaded to OpenReview as a single PDF.
   * You may use as many pages of references and appendix as you wish, but reviewers are not required to read the appendix. 
   * Posting papers on preprint servers like ArXiv is permitted.
 * This is a __non-archival__ workshop. No submission will be indexed nor have archival proceedings.
