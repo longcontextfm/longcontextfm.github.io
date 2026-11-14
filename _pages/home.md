@@ -96,7 +96,7 @@ long-context foundation models across various AI disciplines, including but not 
             <br>University of Texas at Austin</p>
         </div>
         <div class="team-member">
-            <img src="/assets/img/speakers/ali.jgp" alt="Name 4">
+            <img src="/assets/img/speakers/ali.jpg" alt="Name 4">
             <p><a href="https://ahatamiz.github.io/">Ali Hatamizadeh</a>
             <br>NVIDIA</p>
         </div>
