@@ -16,10 +16,10 @@ Workshop schedule to be released.
 <div class="dates-box">
     <h3>Important Dates</h3>
     <ul> <b>
-        <li>Submission Deadline: <s>September 10, 2026, 23:59 AOE</s><br>Extended: September 13, 2026, 23:59 AOE</li>
-        <li>Review Period: <s>September 11–25, 2026, 23:59 AOE</s><br>Extended: September 14–25, 2026, 23:59 AOE</li>
-        <li>Decisions: September 29, 2026, 23:59 AOE</li>
-        <li>Camera Ready: November 13, 2026, 23:59 AOE</li>
+        <li>Submission Deadline: <s>September 10, 2026, 23:59 AOE</s><br><s>Extended: September 13, 2026, 23:59 AOE</s></li>
+        <li>Review Period: <s>September 11–25, 2026, 23:59 AOE</s><br><s>Extended: September 14–25, 2026, 23:59 AOE</s></li>
+        <li>Decisions: <s>September 29, 2026, 23:59 AOE</s></li>
+        <li>Camera Ready: <s>November 13, 2026, 23:59 AOE</s></li>
         </b>
     </ul>
 </div>
@@ -81,58 +81,50 @@ long-context foundation models across various AI disciplines, including but not 
 <html>
     <div class="team-container">
         <div class="team-member">
-            <img src="/assets/img/speakers/yusun.jpg" alt="Name 1">
-            <p><a href="https://yueatsprograms.github.io/"> Yu Sun</a>
-            <br>Stanford University <br> Nvidia </p>
+            <img src="/assets/img/speakers/ali.jpg" alt="Ali Hatamizadeh">
+            <p><a href="https://ahatamiz.github.io/">Ali Hatamizadeh</a>
+            <br>NVIDIA</p>
         </div>
         <div class="team-member">
-            <img src="/assets/img/speakers/danfu.jpeg" alt="Name 2">
+            <img src="/assets/img/speakers/joungbin.jpg" alt="Joungbin An">
+            <p><a href="https://sites.google.com/view/joungbinan/">Joungbin An</a>
+            <br>University of Texas at Austin</p>
+        </div>
+        <div class="team-member">
+            <img src="/assets/img/speakers/danfu.jpeg" alt="Dan Fu">
             <p> <a href="https://danfu.org/">Dan Fu</a>
              <br> University of California, San Diego <br> Together AI </p>
         </div>
         <div class="team-member">
-            <img src="/assets/img/speakers/kristen.jpg" alt="Name 3">
-            <p><a href="https://www.cs.utexas.edu/~grauman/">Kristen Grauman</a>
-            <br>University of Texas at Austin</p>
-        </div>
-        <div class="team-member">
-            <img src="/assets/img/speakers/ali.jpg" alt="Name 4">
-            <p><a href="https://ahatamiz.github.io/">Ali Hatamizadeh</a>
-            <br>NVIDIA</p>
+            <img src="/assets/img/speakers/xiye.jpg" alt="Xi Ye">
+            <p><a href="https://xiye17.github.io/">Xi Ye</a>
+            <br>University of Alberta</p>
         </div>
     </div>
 </html>
-
-More to be announced.
 
 ## Panelists
 
 <html>
     <div class="team-container">
          <div class="team-member">
-            <img src="/assets/img/speakers/jiayuan.jpg" alt="Name 1">
+            <img src="/assets/img/speakers/jiayuan.jpg" alt="Jiayuan Mao">
             <p><a href="https://jiayuanm.com/">Jiayuan Mao</a>
             <br>University of Pennsylvania</p>
         </div>
         <div class="team-member">
-            <img src="/assets/img/speakers/tba.jpg" alt="Name 3">
-            <p><a href="">TBA</a>
-            <br></p>
+            <img src="/assets/img/speakers/ali.jpg" alt="Ali Hatamizadeh">
+            <p><a href="https://ahatamiz.github.io/">Ali Hatamizadeh</a>
+            <br>NVIDIA</p>
         </div>
         <div class="team-member">
-            <img src="/assets/img/speakers/tba.jpg" alt="Name 4">
-            <p><a href="">TBA</a>
-            <br></p>
-        </div>
-        <div class="team-member">
-            <img src="/assets/img/speakers/tba.jpg" alt="Name 1">
-            <p><a href="">TBA</a>
-            <br></p>
+            <img src="/assets/img/speakers/bhuwan.jpg" alt="Bhuwan Dhingra">
+            <p><a href="https://users.cs.duke.edu/~bdhingra/">Bhuwan Dhingra</a>
+            <br>Duke University</p>
         </div>
     </div>
 </html>
 
-More to be announced.
 
 ## Organizers
 <html>
