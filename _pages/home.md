@@ -5,11 +5,7 @@ title: Workshop on Long Context Foundation Models (LCFM)
 nav_order: 1
 ---
 
-<!-- # Announcements
-
-Workshop schedule to be released.
-<br><br><br> -->
-
+<strong class="news-label">[News]</strong> The workshop schedule is out! [View the schedule]({{ '/schedule/' | relative_url }}).
 
 # Call for Papers
 <br>
@@ -199,6 +195,14 @@ long-context foundation models across various AI disciplines, including but not 
 </html> -->
 
 <style>
+.news-label {
+    color: #8b1e1e;
+}
+
+html[data-theme='dark'] .news-label {
+    color: #ff9b9b;
+}
+
     /* Style for the team container */
 .team-container {
     display: grid;
