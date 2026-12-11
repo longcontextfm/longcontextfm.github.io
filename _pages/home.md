@@ -183,16 +183,13 @@ long-context foundation models across various AI disciplines, including but not 
     </div>
 </html>
 
-<!-- ## Sponsor
+## Sponsors
 
 <html>
-    <div class="team-container">
-        <div class="team-member">
-            <img src="/assets/img/together.png" alt="Together">
-            <a href="https://www.together.ai/">Together AI</a>
-        </div>
+    <div class="sponsor-logos">
+        <a href="https://sig.com/"><img src="/assets/img/sponsors/susquehanna.png" alt="Susquehanna"></a>
     </div>
-</html> -->
+</html>
 
 <style>
 .news-label {
@@ -241,6 +238,16 @@ html[data-theme='dark'] .news-label {
   width: 150px;
   height: 150px;
   padding: 10px;
+}
+
+.sponsor-logos {
+    padding: 20px;
+}
+
+.sponsor-logos img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
 }
 
 .sponsor-container {
