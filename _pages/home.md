@@ -118,6 +118,11 @@ long-context foundation models across various AI disciplines, including but not 
             <p><a href="https://users.cs.duke.edu/~bdhingra/">Bhuwan Dhingra</a>
             <br>Duke University</p>
         </div>
+        <div class="team-member">
+            <img src="/assets/img/speakers/zhijian.jpg" alt="Zhijian Liu">
+            <p><a href="https://zhijianliu.com/">Zhijian Liu</a>
+            <br>University of California, San Diego <br> Inco AI</p>
+        </div>
     </div>
 </html>
 

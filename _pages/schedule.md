@@ -51,6 +51,7 @@ All times are in Atlanta local time (EST).
         <li>Jiayuan Mao (UPenn &amp; Amazon FAR)</li>
         <li>Ali Hatamizadeh (NVIDIA)</li>
         <li>Bhuwan Dhingra (Duke University)</li>
+        <li>Zhijian Liu (UCSD &amp; Inco AI)</li>
       </ul>
     </div>
   </li>
