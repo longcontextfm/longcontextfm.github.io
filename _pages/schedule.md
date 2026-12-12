@@ -27,7 +27,7 @@ All times are in Atlanta local time (EST).
   </li>
   <li>
     <span class="schedule-time">10:30–11:30</span>
-    <strong>Poster Session 1</strong>
+    <div><strong>Poster Session 1</strong><br>Hall C1, on the poster boards A602–A613 and A702–A713.</div>
   </li>
   <li>
     <span class="schedule-time">11:30–12:00</span>
@@ -57,7 +57,7 @@ All times are in Atlanta local time (EST).
   </li>
   <li>
     <span class="schedule-time">14:30–15:30</span>
-    <strong>Poster Session 2</strong>
+    <div><strong>Poster Session 2</strong><br>Hall C1, on the poster boards A602–A613 and A702–A713.</div>
   </li>
   <li class="schedule-break">
     <span class="schedule-time">15:30–15:35</span>
