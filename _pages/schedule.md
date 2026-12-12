@@ -72,8 +72,8 @@ All times are in Atlanta local time (EST).
         <li><em>LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</em></li>
         <li><em>Can We Answer More with Less Context? Harness Engineering for Agentic RAG with Recursive Language Models</em></li>
         <li><em>SketchSSM: Write to the Full State, Read from a Compact Sketch</em></li>
-        <li><em>LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study</em></li>
         <li><em>Agent Online Learning Beyond Memory</em></li>
+        <li><em>LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study</em></li>
       </ul>
     </div>
   </li>
